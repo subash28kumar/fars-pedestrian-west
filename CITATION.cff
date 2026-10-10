@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "fars-pedestrian-west: Post-pandemic pedestrian deaths on high-speed roads in the Western U.S., FARS 2016-2024"
+version: 1.0.0
+doi: 10.5281/zenodo.23273117
+authors:
+  - family-names: Kumar
+    given-names: Subash
+    orcid: "https://orcid.org/0009-0003-6661-3424"
+    affiliation: "Independent Researcher, Ellicott City, Maryland, USA"
+repository-code: "https://github.com/subash28kumar/fars-pedestrian-west"
+url: "https://doi.org/10.5281/zenodo.23273117"
+license: MIT
+date-released: 2026-10-10
+keywords:
+  - pedestrian safety
+  - fatalities
+  - speed limit
+  - FARS
+  - Western United States
