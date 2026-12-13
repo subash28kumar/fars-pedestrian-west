@@ -12,7 +12,7 @@ Needs (already in your FARS_2016_2024 folder):
     fars_peds.parquet, census_pop_2010_2019.csv, census_pop_2020_2024.csv
 Run:
     python fars_trr_extra.py
-Then copy everything it prints and send it to Claude.
+Then review the printed tables.
 Outputs: trr_A_unknowns.csv, trr_B_mechanisms.csv, trr_C_excess.csv
 """
 from pathlib import Path
@@ -161,4 +161,4 @@ for name in ["All pedestrian deaths", "45+ mph", "Under 45 mph",
 c_tab = pd.DataFrame(c_rows)
 print(c_tab.to_string(index=False))
 c_tab.to_csv(BASE / "trr_C_excess.csv", index=False)
-print("\nDone. Please copy everything above and send it to Claude.")
+print("\nDone.")
